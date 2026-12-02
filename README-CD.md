@@ -57,5 +57,14 @@ How to confirm Docker is installed and that Ubuntu on the EC2 instance can succe
 
 ## Scripting Container Application Refresh
 Description of the bash script
-How to test / verify that the script successfully performs its taskings
-LINK to bash script in repository
+![Bash script](https://github.com/WSU-kduncan/ceg3120-cicd-tisler4-f26/blob/main/deployment/refreshscript.sh)
+- `docker stop button-site ` is stopping the running process
+- `docker rm button-site ` is removing the stopped process
+- `docker pull armedpotato/button-site:latest` is pulling the latest version of the image
+- `docker run -d --restart unless-stopped --name button-site -p 80:80 armedpotato/button-site:latest` is running the image deatached so it can run in the background, and will persist if rebooted.
+
+To test if the script works run `./ceg3120-cicd-tisler4-f26/deployment/refreshscript.sh` and check if the creation data is a few seconds ago
+
+  ![Docker checks](images/CD1.6.png)
+
+
