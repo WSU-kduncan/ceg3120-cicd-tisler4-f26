@@ -45,10 +45,15 @@ How to confirm Docker is installed and that Ubuntu on the EC2 instance can succe
  ![Docker checks](images/CD1.3.png)
 
 ## Testing on EC2 Instance
-How to pull container image from DockerHub repository
-How to run container from image
-Note the differences between using the -it flag and the -d flags and which you would recommend once the testing phase is complete
-How to verify that the container is successfully serving the web application
+- My pull command: `docker pull armedpotato/button-site`
+- My run command: `docker run -d -p 80:80 --name button-site armedpotato/button-site:latest`
+
+-d is to run the prosses in the background so if the terminal closes it stays running
+-it does not, it runs it attached to the terminal so if the terminal closes so does the process
+
+- to verify its running: `http://18.235.119.254`
+  ![Docker checks](images/CD1.4.png)
+  ![Docker checks](images/CD1.5.png)
 
 ## Scripting Container Application Refresh
 Description of the bash script
