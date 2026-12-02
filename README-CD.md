@@ -7,7 +7,11 @@
 - Instance type: t2.medium
 - volume size: 30 GB
 - Security Group configuration
-- Security Group configuration justification / explanation
+    ![Security Group Config](images/diagram.png)
+
+   - SSH is limited to my home IP and Wright state IP.
+  - The website is open to any traffic
+  - The webhooks are on GitHubs IP and my home IP.
 
 ## Docker Setup on OS on the EC2 instance
 How to install Docker for OS on the EC2 instance
