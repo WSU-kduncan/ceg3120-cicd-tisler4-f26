@@ -3,6 +3,7 @@
 # Part 1
 
 ## EC2 Instance Details
+  ![Instance Details](images/CD1.2.png)
 - AMI information: Ubuntu Server 26.04 LTS, ami-02fffd5f990bcc920.
 - Instance type: t2.medium
 - volume size: 30 GB
