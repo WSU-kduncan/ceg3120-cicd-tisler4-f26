@@ -84,7 +84,7 @@ To test if the script works run `./ceg3120-cicd-tisler4-f26/deployment/refreshsc
     - I match to make sure the `payload` is a `success`
     
   to verify the definition file loaded you can run `webhook -hooks /home/ubuntu/ceg3120-cicd-tisler4-f26/deployment/hooks.json -verbose`
-   ![verify install](images/CD2.2.png)
+   ![verify load](images/CD2.2.png)
    
   [hooks](https://github.com/WSU-kduncan/ceg3120-cicd-tisler4-f26/blob/main/deployment/hooks.json)
   
