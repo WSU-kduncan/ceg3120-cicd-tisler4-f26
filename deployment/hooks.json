@@ -1,1 +1,6 @@
-
+[
+  {
+    "id": "redeploy-webhook",
+    "execute-command": "/home/ubuntu/ceg3120-cicd-tisler4-f26/deployment/refreshscript.sh"
+  }
+]
