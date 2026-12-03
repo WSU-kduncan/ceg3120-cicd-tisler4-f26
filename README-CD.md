@@ -78,14 +78,27 @@ To test if the script works run `./ceg3120-cicd-tisler4-f26/deployment/refreshsc
   ![verify install](images/CD2.1.png)
 
   Summary of the webhook definition file
-  How to verify definition file was loaded by webhook
-  How to verify webhook is receiving payloads that trigger it
-    how to monitor logs from running webhook
-    what to look for in docker process views
-  LINK to definition file in repository
+    - I use the match to check the `X-Hub-Signature-256` header matches with github
+    - I match to check if the `X-GitHub-Event` header is `workflow_run` so it triggers on workflow
+    - I match to check that `actions` must be `completed`
+    - I match to make sure the `payload` is a `success`
+    
+  to verify the definition file loaded you can run `webhook -hooks /home/ubuntu/ceg3120-cicd-tisler4-f26/deployment/hooks.json -verbose`
+   ![verify install](images/CD2.2.png)
+   
+  [hooks](https://github.com/WSU-kduncan/ceg3120-cicd-tisler4-f26/blob/main/deployment/hooks.json)
+  
 ## Configure a webhook Service on EC2 Instance
   Summary of webhook service file contents
-  How to enable and start the webhook service
-  How to verify webhook service is capturing payloads and triggering bash script
-  LINK to service file in repository
+    - `[Unit]` holds a description of the service
+    - `[Service]` hold the `ExecStart` which runs the command: `/usr/bin/webhook -hooks /home/ubuntu/ceg3120-cicd-tisler4-f26/deployment/hooks.json -verbose`.
+    - `[Install]` holds `WantedBy=multi-user.target` so that the service starts on boot
+  to enable and start the webhook service
+    - `sudo cp ~/ceg3120-cicd-tisler4-f26/deployment/webhook.service /etc/systemd/system/webhook.service`
+    - `sudo systemctl daemon-reload`
+    - `sudo systemctl enable --now webhook`
+    
+  to verify webhook service is capturing payloads and triggering bash script you can run  `systemctl status webhook`
+  
+  [Service](https://github.com/WSU-kduncan/ceg3120-cicd-tisler4-f26/blob/main/deployment/webhook.service)
 
