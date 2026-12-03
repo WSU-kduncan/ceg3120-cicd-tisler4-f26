@@ -1,6 +1,19 @@
 [
   {
     "id": "redeploy-webhook",
-    "execute-command": "/home/ubuntu/ceg3120-cicd-tisler4-f26/deployment/refreshscript.sh"
+    "execute-command": "/home/ubuntu/ceg3120-cicd-tisler4-f26/deployment/refreshscript.sh",
+    "trigger-rule":  
+    {
+      "match":
+      {
+        "type": "payload-hmac-sha256",
+        "secret": "%yvib9nmgFg6IMbmmONftuniMI^IfniNfnnur2B#YenurfkvtpmonyFy",
+        "parameter":
+        {
+          "source": "header",
+          "name": "X-Hub-Signature-256"
+        }
+      }
+    } 
   }
 ]
