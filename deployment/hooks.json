@@ -2,18 +2,59 @@
   {
     "id": "redeploy-webhook",
     "execute-command": "/home/ubuntu/ceg3120-cicd-tisler4-f26/deployment/refreshscript.sh",
-    "trigger-rule":  
+    "trigger-rule":
     {
-      "match":
-      {
-        "type": "payload-hmac-sha256",
-        "secret": "%yvib9nmgFg6IMbmmONftuniMI^IfniNfnnur2B#YenurfkvtpmonyFy",
-        "parameter":
+      "and": 
+      [
         {
-          "source": "header",
-          "name": "X-Hub-Signature-256"
+          "match":
+          {  
+            "type": "payload-hmac-sha256",
+            "secret": "%yvib9nmgFg6IMbmmONftuniMI^IfniNfnnur2B#YenurfkvtpmonyFy",
+            "parameter":
+            {
+              "source": "header",
+              "name": "X-Hub-Signature-256"
+            }
+          }
+        }, 
+        {
+          "match":
+          {  
+            "type": "value",
+            "value": "workflow_run",
+            "parameter":
+            {
+              "source": "header",
+              "name": "X-GitHub-Event"
+            }
+          }
+        }, 
+        {
+          "match":
+          {  
+            "type": "value",
+            "value": "completed",
+            "parameter":
+            {
+              "source": "payload",
+              "name": "action"
+            }
+          }
+        },
+        {
+          "match":
+          {  
+            "type": "value",
+            "value": "success",
+            "parameter":
+            {
+              "source": "payload",
+              "name": "workflow_run.conclusion"
+            }
+          }
         }
-      }
-    } 
+      ]
+    }
   }
 ]
