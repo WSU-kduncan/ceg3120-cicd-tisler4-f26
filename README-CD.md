@@ -93,10 +93,11 @@ To test if the script works run `./ceg3120-cicd-tisler4-f26/deployment/refreshsc
   - `[Unit]` holds a description of the service
   - `[Service]` hold the `ExecStart` which runs the command: `/usr/bin/webhook -hooks /home/ubuntu/ceg3120-cicd-tisler4-f26/deployment/hooks.json -verbose`.
   - `[Install]` holds `WantedBy=multi-user.target` so that the service starts on boot
+    
   to enable and start the webhook service
-    - `sudo cp ~/ceg3120-cicd-tisler4-f26/deployment/webhook.service /etc/systemd/system/webhook.service`
-    - `sudo systemctl daemon-reload`
-    - `sudo systemctl enable --now webhook`
+  - `sudo cp ~/ceg3120-cicd-tisler4-f26/deployment/webhook.service /etc/systemd/system/webhook.service`
+  - `sudo systemctl daemon-reload`
+  - `sudo systemctl enable --now webhook`
     
   to verify webhook service is capturing payloads and triggering bash script you can run  `systemctl status webhook`
   
