@@ -112,7 +112,7 @@ verifies a successful payload delivery
 ![verify load](images/CD3.1.png)
    
 ## GitHub Webhooks vs. DockerHub Webhooks - contrast the two:
-  What event sends a payload, and when that happens in your pipeline
-  How the receiving server can verify who sent the payload
-  Which you would use for this deployment, and why
+  - The GitHub event that triggers my payload is the workflow_run event, and that happens after my action triggers from a push with a tag. On Docker Hub, the event that triggers a payload is when the image is received on Docker Hub.
+  - The receiving server can verify who sent the payload with webhooks as GitHub signs the payload with a shared secret that both the server and GitHub have. Docker cannot verify where a payload comes from
+  - I chose the GitHub webhook for this deployment because it can verify where the payload comes from. If someone has my URL, they can't trigger my script because they don't have the secret.
 
