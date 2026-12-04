@@ -107,6 +107,7 @@ To test if the script works run `./ceg3120-cicd-tisler4-f26/deployment/refreshsc
 ## Configuring a GitHub Webhook
   - to enable GitHub to send payloads to the EC2 webhook listener I went to the setting on the repo and added a webhook and gave it this payload URL `http://18.235.119.254:9000/hooks/redeploy-webhook`
   - The event I chose, workflow_run, only triggers to send a payload to the EC2 webhook listener when a workflow run finishes. This makes sure that the new image is already built and on DockerHub before my server pulls it unlike a push.
+    
 verifies a successful payload delivery
 ![verify load](images/CD3.1.png)
    
