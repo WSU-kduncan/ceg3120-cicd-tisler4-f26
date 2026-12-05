@@ -1,3 +1,4 @@
+#!/bin/bash
 docker stop button-site 
 docker rm button-site 
 docker pull armedpotato/button-site:latest
