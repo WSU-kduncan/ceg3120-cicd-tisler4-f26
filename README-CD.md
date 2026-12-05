@@ -137,11 +137,15 @@ verifies a successful payload delivery
 ![Instance and Security Group](images/CD1.1.png)
 ![Instance and Security Group](images/CD1.2.png)
 
+These prove that i have built an instance with the required security groups
+
 ## Docker on the instance 
 ![Docker on the instance](images/CD1.3.png)
+This shows that i gave the right security privileges so i can run docker --version, and docker ps without sudo
 
 ## Site from your image 
 ![Site from your image](images/CD1.5.png)
+
 
 ## Refresh script 
 ![Refresh script](images/CD1.6.png)
