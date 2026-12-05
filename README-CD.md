@@ -149,7 +149,7 @@ This shows my site running on the instances elastic ip
 
 ## Refresh script 
 ![Refresh script](images/CD1.6.png)
-
+This show the refreshscript.sh running and pulling and running the new image
 
 ## Restart behavior 
 ![Restart behavior ](images/CDt5.png)
@@ -157,17 +157,22 @@ This shows that the container comes back after a reboot on its own
 
 ## Hook loaded 
 ![Refresh script](images/CD2.2.png)
+This showa that the hooks are set up properly and running
 
 ## Service 
 ![Service](images/CDt7.png)
+This Shows that the webhook listener is up and running and waiting
 
 ## Payload delivery 
 ![Payload delivery](images/CD3.1.png)
+This shows that payloads are going through succesfully
 
 ## Negative test 
 ![Negative test](images/CDt9.png)
+This shows that a payload that does not match the hooks does not run
 
 ## End to end 
 ![End to end](images/CDt10b.png)
 ![End to end](images/CDt10a.png)
 ![End to end](images/CDt10.png)
+These show that a new version of the website is built and running with the new tag
