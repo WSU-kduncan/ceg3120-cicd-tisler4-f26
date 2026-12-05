@@ -1,4 +1,15 @@
+# Continuous Deployment Project Overview
 
+## What is the goal of this project
+The goal of this project was to create and understand continuous deployment. So when I push a tag to GitHub, it automatically updates the running website on an EC2 instance so that you don't have to manually input every change.
+
+## What tools are used in this project and what are their roles
+
+## Diagram of project
+
+## Resources Section
+Note: this can be at document top, scattered within document as resources were used, or placed at bottom
+Add resources used in the project by linking them and making a statement of how it was used. If generative AI was used, state which platform and what prompts were given and again, a statement of how it was used.
 
 # Part 1
 
