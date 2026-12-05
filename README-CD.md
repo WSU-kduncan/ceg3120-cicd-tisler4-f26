@@ -94,10 +94,10 @@ To test if the script works run `./ceg3120-cicd-tisler4-f26/deployment/refreshsc
   ![verify install](images/CD2.1.png)
 
   Summary of the webhook definition file
-    - I use the match to check the `X-Hub-Signature-256` header matches with github
-    - I match to check if the `X-GitHub-Event` header is `workflow_run` so it triggers on workflow
-    - I match to check that `actions` must be `completed`
-    - I match to make sure the `payload` is a `success`
+  - I use the match to check the `X-Hub-Signature-256` header matches with github
+  - I match to check if the `X-GitHub-Event` header is `workflow_run` so it triggers on workflow
+  - I match to check that `actions` must be `completed`
+  - I match to make sure the `payload` is a `success`
     
   to verify the definition file loaded you can run `webhook -hooks /home/ubuntu/ceg3120-cicd-tisler4-f26/deployment/hooks.json -verbose`
    ![verify load](images/CD2.2.png)
