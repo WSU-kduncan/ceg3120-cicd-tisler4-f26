@@ -145,13 +145,15 @@ This shows that i gave the right security privileges so i can run docker --versi
 
 ## Site from your image 
 ![Site from your image](images/CD1.5.png)
-
+This shows my site running on the instances elastic ip
 
 ## Refresh script 
 ![Refresh script](images/CD1.6.png)
 
+
 ## Restart behavior 
 ![Restart behavior ](images/CDt5.png)
+This shows that the container comes back after a reboot on its own
 
 ## Hook loaded 
 ![Refresh script](images/CD2.2.png)
