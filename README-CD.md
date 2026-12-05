@@ -4,8 +4,13 @@
 The goal of this project was to create and understand continuous deployment. So when I push a tag to GitHub, it automatically updates the running website on an EC2 instance so that you don't have to manually input every change.
 
 ## What tools are used in this project and what are their roles
+- GitHub used for: actions, webhooks, deployment, and the repository
+- Docker Hub used for: image version storage
+- AWS used for: server hosting an EC2 server
+- Docker used for: running the website in a container on the EC2 instance
 
 ## Diagram of project
+  ![Diagram](images/diagramp7.png)
 
 ## Resources Section
 Note: this can be at document top, scattered within document as resources were used, or placed at bottom
