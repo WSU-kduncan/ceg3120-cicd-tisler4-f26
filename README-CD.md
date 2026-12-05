@@ -147,16 +147,21 @@ verifies a successful payload delivery
 ![Refresh script](images/CD1.6.png)
 
 ## Restart behavior 
+![Restart behavior ](images/CDt5.png)
 
 ## Hook loaded 
 ![Refresh script](images/CD2.2.png)
 
 ## Service 
+![Service](images/CDt7.png)
 
 ## Payload delivery 
 ![Payload delivery](images/CD3.1.png)
 
 ## Negative test 
+![Negative test](images/CDt9.png)
 
 ## End to end 
-
+![End to end](images/CDt10b.png)
+![End to end](images/CDt10a.png)
+![End to end](images/CDt10.png)
