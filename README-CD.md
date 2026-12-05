@@ -13,7 +13,7 @@ The goal of this project was to create and understand continuous deployment. So 
   ![Diagram](images/diagramp7.png)
 
 ## Resources Section
-[adnanh's webhook](https://github.com/adnanh/webhook)
+[adnanh's `webhook`](https://github.com/adnanh/webhook)
 
 [`webhook` - Hook Rules](https://github.com/adnanh/webhook/blob/master/docs/Hook-Rules.md)
 
