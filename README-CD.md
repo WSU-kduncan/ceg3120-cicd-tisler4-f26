@@ -13,8 +13,14 @@ The goal of this project was to create and understand continuous deployment. So 
   ![Diagram](images/diagramp7.png)
 
 ## Resources Section
-Note: this can be at document top, scattered within document as resources were used, or placed at bottom
-Add resources used in the project by linking them and making a statement of how it was used. If generative AI was used, state which platform and what prompts were given and again, a statement of how it was used.
+[adnanh's webhook](https://github.com/adnanh/webhook)
+[`webhook` - Hook Rules](https://github.com/adnanh/webhook/blob/master/docs/Hook-Rules.md)
+[GitHub - Creating webhooks](https://docs.github.com/en/webhooks/using-webhooks/creating-webhooks)
+[Docker - webhooks](https://docs.docker.com/docker-hub/repos/manage/webhooks/)
+[GitHub - viewing webhook deliveries](https://docs.github.com/en/webhooks/testing-and-troubleshooting-webhooks/viewing-webhook-deliveries)
+[GitHub - validating webhook deliveries](https://docs.github.com/en/webhooks/using-webhooks/validating-webhook-deliveries)
+[GitHub - webhook events and payloads](https://docs.github.com/en/webhooks/webhook-events-and-payloads)
+[Docker Docs](https://docs.docker.com/engine/install/ubuntu/) 
 
 # Part 1
 
