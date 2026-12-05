@@ -132,3 +132,31 @@ verifies a successful payload delivery
   - The receiving server can verify who sent the payload with webhooks as GitHub signs the payload with a shared secret that both the server and GitHub have. Docker cannot verify where a payload comes from
   - I chose the GitHub webhook for this deployment because it can verify where the payload comes from. If someone has my URL, they can't trigger my script because they don't have the secret.
 
+# Testing and Proof
+## Instance and Security Group 
+![Instance and Security Group](images/CD1.1.png)
+![Instance and Security Group](images/CD1.2.png)
+
+## Docker on the instance 
+![Docker on the instance](images/CD1.3.png)
+
+## Site from your image 
+![Site from your image](images/CD1.5.png)
+
+## Refresh script 
+![Refresh script](images/CD1.6.png)
+
+## Restart behavior 
+
+## Hook loaded 
+![Refresh script](images/CD2.2.png)
+
+## Service 
+
+## Payload delivery 
+![Payload delivery](images/CD3.1.png)
+
+## Negative test 
+
+## End to end 
+
